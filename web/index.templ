@@ -31,6 +31,12 @@ templ base(title string, body templ.Component, impressum *config.Impressum, hone
             margin-right: auto;
         }
 
+        /* FAIRDOMHub logo is wide; override the inline 256px limit. */
+        #image {
+            max-width: min(420px, 90%) !important;
+            margin: 1rem 0;
+        }
+
         .centered-div {
             text-align: center;
         }
@@ -48,11 +54,11 @@ templ base(title string, body templ.Component, impressum *config.Impressum, hone
             overflow: hidden;
             margin: 1rem 0 2rem;
             outline-offset: 2px;
-            outline: #b16286 solid 4px;
+            outline: #3b97d2 solid 4px;
         }
 
         .bar-inner {
-            background-color: #b16286;
+            background-color: #3b97d2;
             height: 100%;
             width: 0;
             transition: width 0.25s ease-in;
@@ -75,9 +81,9 @@ templ base(title string, body templ.Component, impressum *config.Impressum, hone
 						<p>
 							{ localizer.T("protected_by") } <a href="https://github.com/TecharoHQ/anubis">Anubis</a> { localizer.T("protected_from") } <a
 	href="https://techaro.lol"
->Techaro</a>. { localizer.T("made_with") }.
+>Techaro</a>.
 						</p>
-						<p>{ localizer.T("mascot_design") } <a href="https://bsky.app/profile/celphase.bsky.social">{ localizer.T("celphase") }</a>.</p>
+						<p><a href="https://fairdomhub.org">FAIRDOMHub</a></p>
 						if impressum != nil {
 							<p>
 								@templ.Raw(impressum.Footer)

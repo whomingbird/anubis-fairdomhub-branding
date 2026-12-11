@@ -3,26 +3,28 @@
   --body-preformatted-font: Iosevka Curly Iaso, monospace;
   --body-title-font: Podkova, serif;
 
-  --background: #1d2021;
-  --text: #f9f5d7;
-  --text-selection: #d3869b;
-  --preformatted-background: #3c3836;
-  --link-foreground: #b16286;
-  --link-background: #282828;
-  --blockquote-border-left: 1px solid #bdae93;
+  /* FAIRDOMHub branding: the fairdomhub.org banner colour is used for both
+     colour schemes, because the FAIRDOMHub logo is drawn for a dark background. */
+  --background: #38485b;
+  --text: #ecf0f0;
+  --text-selection: #3b97d2;
+  --preformatted-background: #2d3a4a;
+  --link-foreground: #7cc0ee;
+  --link-background: #38485b;
+  --blockquote-border-left: 1px solid #ecf0f0;
 
-  --progress-bar-outline: #b16286 solid 4px;
-  --progress-bar-fill: #b16286;
+  --progress-bar-outline: #3b97d2 solid 4px;
+  --progress-bar-fill: #3b97d2;
 }
 @media (prefers-color-scheme: light) {
   :root {
-    --background: #f9f5d7;
-    --text: #1d2021;
-    --text-selection: #d3869b;
-    --preformatted-background: #ebdbb2;
-    --link-foreground: #b16286;
-    --link-background: #fbf1c7;
-    --blockquote-border-left: 1px solid #655c54;
+    --background: #38485b;
+    --text: #ecf0f0;
+    --text-selection: #3b97d2;
+    --preformatted-background: #2d3a4a;
+    --link-foreground: #7cc0ee;
+    --link-background: #38485b;
+    --blockquote-border-left: 1px solid #ecf0f0;
   }
 }
 
