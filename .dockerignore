@@ -1,0 +1,10 @@
+.git
+node_modules
+target
+var
+docs
+web/static/wasm
+web/static/js/*.mjs*
+web/static/js/worker
+web/js/gen
+xess/xess.min.css
