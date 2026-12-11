@@ -35,7 +35,7 @@
   "failed_to_sign_jwt": "JWTの署名に失敗しました",
   "invalid_invocation": "MakeChallengeの無効な呼び出し",
   "client_error_browser": "クライアントエラー: ブラウザが最新であることを確認し、後でもう一度お試しください。",
-  "oh_noes": "Oh noes!",
+  "oh_noes": "Unable to process your request",
   "benchmarking_anubis": "Anubisのベンチマーク中！",
   "you_are_not_a_bot": "あなたはボットではありません！",
   "making_sure_not_bot": "あなたがボットでないことを確認しています！",
